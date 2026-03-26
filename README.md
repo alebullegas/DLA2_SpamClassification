@@ -85,7 +85,7 @@ Ecco come appaiono i dati grezzi che il modello deve imparare a distinguere:
 
 | File | Tipo | Descrizione |
 | :--- | :--- | :--- |
-| `split_dataset.py` | 🐍 Script | Lo script si occupa di pulire il dataset (`spam.csv`), mescolarlo e dividerlo rigorosamente in Training Set (80%) e Test Set (20%)|
+| `split_dataset.py` | 🐍 Script | Lo script si occupa di pulire il dataset (`spam.csv`), mescolarlo e dividerlo rigorosamente in Training Set, Validation Set e Test Set|
 | `model_evaluation.py` | 🐍 Script | Lo script che interroga LM Studio, misura la latenza e calcola le metriche sui modelli|
 | `train_unsloth.jsonl` | 📄 Dati | Il file JSONL formattato contenente solo gli esempi per l'addestramento da utilizzare su Colab|
 | `test_benchmark.csv` | 📄 Dati | La parte restante del dataset usato solo per la valutazione finale|
